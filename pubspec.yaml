@@ -1,0 +1,30 @@
+name: greenie
+description: A new Flutter project.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.6 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^8.1.3
+  equatable: ^2.0.5
+  flutter_map: ^6.0.0
+  latlong2: ^0.9.0
+  cupertino_icons: ^1.0.2
+  image_picker: ^1.0.4
+  shared_preferences: ^2.2.2
+  geolocator: ^14.0.2
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
